@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>24/7 Roadside Rescue - Ocala</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="24/7 Roadside Rescue in Ocala, FL. Fast and reliable towing, jump starts, tire changes, lockout service, and fuel delivery. Call Justin at 352-406-4334.">
+  <meta name="keywords" content="Ocala roadside assistance, 24/7 towing Ocala, jump start, tire change, lockout service, fuel delivery, roadside help Marion County">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="24/7 Roadside Rescue">
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      margin: 0; padding: 0;
+      color: #333; line-height: 1.6;
+      background: linear-gradient(to bottom, #f0f4f8, #ffffff);
+    }
+    header {
+      position: sticky; top: 0;
+      background-color: #003366; color: #fff;
+      padding: 15px 0; text-align: center;
+      z-index: 1000; box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    header img { max-width: 120px; display: block; margin: 0 auto 10px; }
+    header h1 { margin: 0; font-size: 1.8rem; }
+    header nav { margin-top: 10px; }
+    header nav a {
+      color: #fff; margin: 0 10px; text-decoration: none; font-weight: bold;
+      transition: color 0.3s; font-size: 0.9rem;
+    }
+    header nav a:hover { color: #ffcc00; }
+    section {
+      padding: 40px 15px; max-width: 900px; margin: 0 auto 30px auto;
+      background-color: #fff; border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      opacity: 0; transform: translateY(30px);
+      transition: opacity 1s ease-out, transform 1s ease-out;
+    }
+    section.visible { opacity: 1; transform: translateY(0); }
+    section h2 { color: #003366; margin-bottom: 20px; text-align: center; font-size: 1.5rem; }
+    .services table { width: 100%; border-collapse: collapse; margin: 0 auto; }
+    .services th, .services td { padding: 10px; border: 1px solid #ddd; text-align: left; font-size: 0.9rem; }
+    .services th { background-color: #003366; color: #fff; }
+    .contact { text-align: center; }
+    .contact a {
+      display: inline-block; padding: 12px 25px; background-color: #ff6600;
+      color: #fff; text-decoration: none; font-weight: bold; border-radius: 5px;
+      margin-top: 10px; transition: background-color 0.3s, transform 0.2s; font-size: 1rem;
+    }
+    .contact a:hover { background-color: #e65500; transform: scale(1.05); }
+    footer { text-align: center; padding: 20px; background-color: #003366; color: #fff; font-size: 0.9rem; }
+    .photos { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-top: 20px; }
+    .photos img {
+      max-width: 100%; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .photos img:hover { transform: scale(1.05); }
+    .testimonials { text-align: center; font-style: italic; font-size: 1.1rem; min-height: 60px; padding: 0 10px; }
+    #map { width: 100%; height: 300px; border-radius: 10px; border: 0; }
+    #backToTop {
+      position: fixed; bottom: 30px; right: 20px;
+      background-color: #ff6600; color: #fff;
+      padding: 10px 15px; border: none; border-radius: 5px;
+      cursor: pointer; font-size: 1rem; display: none;
+      z-index: 1000; box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+      transition: background-color 0.3s, transform 0.2s;
+    }
+    #backToTop:hover { background-color: #e65500; transform: scale(1.05); }
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.5rem; }
+      header nav a { font-size: 0.85rem; margin: 0 5px; }
+      section { padding: 30px 10px; }
+      section h2 { font-size: 1.3rem; }
+      .contact a { padding: 10px 20px; font-size: 0.95rem; }
+      .services th, .services td { font-size: 0.8rem; padding: 8px; }
+    }
+    @media (max-width: 480px) {
+      .services table, .services thead, .services tbody, .services th, .services td, .services tr { display: block; }
+      .services thead tr { display: none; }
+      .services tr { margin-bottom: 15px; border-bottom: 2px solid #ddd; }
+      .services td { text-align: right; padding-left: 50%; position: relative; font-size: 0.85rem; }
+      .services td::before { content: attr(data-label); position: absolute; left: 15px; width: 45%; padding-right: 10px; font-weight: bold; text-align: left; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo-placeholder.png" alt="Business Logo">
+  <h1>Ocala 24/7 Roadside Assistance – Fast & Reliable</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#area">Service Area</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <p>Call Justin: <a href="tel:3524064334" style="color:#ffcc00;">352-406-4334</a></p>
+</header>
+
+<section id="about" class="fade">
+  <h2>Ocala 24/7 Roadside Assistance You Can Trust</h2>
+  <p>24/7 Roadside Rescue provides fast, professional roadside assistance throughout Ocala and surrounding areas in Marion County. Owner Justin ensures every customer receives prompt help with towing, jump starts, tire changes, lockout service, or fuel delivery.</p>
+</section>
+
+<section id="services" class="services fade">
+  <h2>Our Roadside Assistance Services</h2>
+  <p>We offer comprehensive Ocala roadside services 24/7 at competitive prices:</p>
+  <table>
+    <tr><th>Service</th><th>Price*</th></tr>
+    <tr><td data-label="Service">Towing (up to 10 miles)</td><td data-label="Price">$75</td></tr>
+    <tr><td data-label="Service">Jump Start</td><td data-label="Price">$40</td></tr>
+    <tr><td data-label="Service">Tire Change / Flat Repair</td><td data-label="Price">$50</td></tr>
+    <tr><td data-label="Service">Lockout Service</td><td data-label="Price">$60</td></tr>
+    <tr><td data-label="Service">Fuel Delivery</td><td data-label="Price">$45</td></tr>
+  </table>
+  <p style="text-align:center; font-size:0.8rem; margin-top:10px;">*Prices are competitive with Marion County averages.</p>
+</section>
+
+<section id="area" class="fade">
+  <h2>Serving Ocala & Surrounding Areas</h2>
+  <p>We proudly serve Ocala, Silver Springs, Belleview, Summerfield, and all nearby Marion County communities. For immediate 24/7 roadside assistance, call Justin at <a href="tel:3524064334">352-406-4334</a>.</p>
+  <iframe id="map" src="https://www.google.com/maps/embed/v1/place?key=YOUR_API_KEY&q=Ocala,FL" allowfullscreen></iframe>
+</section>
+
+<section id="photos" class="photos fade">
+  <h2>Our Team & Equipment</h2>
+  <div class="photos">
+    <img src="photo1-placeholder.jpg" alt="Service Photo 1">
+    <img src="photo2-placeholder.jpg" alt="Service Photo 2">
+  </div>
+</section>
+
+<section id="testimonials" class="fade">
+  <h2>Trusted Ocala Roadside Assistance</h2>
+  <div class="testimonials" id="testimonial-text">
+    "Fast, reliable, and friendly roadside service!" – Sarah J.
+  </div>
+</section>
+
+<section id="contact" class="contact fade">
+  <h2>Call for 24/7 Roadside Assistance in Ocala</h2>
+  <p>For immediate help with towing, lockouts, jump starts, tire changes, or fuel delivery, call Justin at <a href="tel:3524064334">352-406-4334</a>. Available 24/7 throughout Ocala and surrounding areas.</p>
+  <a href="tel:3524064334">Call 352-406-4334</a>
+</section>
+
+<footer>
+  &copy; 2025 24/7 Roadside Rescue - Serving Ocala & Surrounding Areas
+</footer>
+
+<button id="backToTop" onclick="window.scrollTo({top:0, behavior:'smooth'});">↑ Top</button>
+
+<script>
+  const testimonials = [
+    '"Fast, reliable, and friendly roadside service!" – Sarah J.',
+    '"Justin came to the rescue in no time! Highly recommend!" – Mike L.',
+    '"Affordable, professional 24/7 roadside help in Marion County." – Karen S.'
+  ];
+  let idx = 0;
+  const testimonialEl = document.getElementById('testimonial-text');
+  setInterval(() => { idx = (idx + 1) % testimonials.length; testimonialEl.textContent = testimonials[idx]; }, 4000);
+
+  const fadeSections = document.querySelectorAll('.fade');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('visible'); } });
+  }, { threshold: 0.1 });
+  fadeSections.forEach(section => observer.observe(section));
+
+  const backToTop = document.getElementById('backToTop');
+  window.addEventListener('scroll', () => {
+    backToTop.style.display = window.scrollY > 300 ? 'block' : 'none';
+  });
+</script>
+
+</body>
+</html>
